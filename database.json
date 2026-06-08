@@ -1,0 +1,27 @@
+{
+  "history": {
+    "data1": {
+      "temperature": 50,
+      "status": "NORMAL",
+      "runtime": 120,
+      "time": "22:20"
+    },
+    "data2": {
+      "temperature": 45,
+      "status": "NORMAL",
+      "runtime": 180,
+      "time": "22:21"
+    },
+    "data3": {
+      "temperature": 55,
+      "status": "WARNING",
+      "runtime": 200,
+      "time": "22:22"
+    }
+  },
+  "transformer": {
+    "temperature": 50,
+    "status": "NORMAL",
+    "runtime": 120
+  }
+}

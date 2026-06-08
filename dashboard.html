@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+Smart Transformer Monitoring
+</title>
+
+<link rel="stylesheet"
+href="dashboard.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <h2>
+            Smart Transformer
+        </h2>
+
+        <ul>
+
+            <li class="active">
+                Dashboard
+            </li>
+
+            <li onclick="location.href='monitoring.html'">
+    Monitoring
+</li>
+
+            <li>
+                History Data
+            </li>
+
+            <li onclick="location.href='alarm.html'">
+    Alarm Log
+</li>
+
+           <li onclick="location.href='maintenance.html'">
+    Maintenance
+</li>
+
+            <li>
+                Settings
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- MAIN -->
+
+    <main class="main">
+
+       <div class="topbar">
+
+    <div>
+
+        <h1>
+            Monitoring Dashboard
+        </h1>
+
+        <p id="lastUpdate">
+            Last Update : --
+        </p>
+
+    </div>
+
+    <div class="clock">
+
+        <span id="clock">
+            00:00:00
+        </span>
+
+    </div>
+
+</div>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>Temperature</h3>
+
+                <p id="temp">
+                    27.4 °C
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Status</h3>
+
+                <p id="status">
+                    NORMAL
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Runtime</h3>
+
+                <p id="runtime">
+                    120 s
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Relay</h3>
+
+                <p>
+                    ON
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="content">
+
+            <div class="chart-box">
+
+                <h2>
+                    Temperature Trend
+                </h2>
+
+                <canvas id="tempChart"></canvas>
+
+            </div>
+
+            <div class="oled-box">
+
+                <h2>
+                    OLED Virtual
+                </h2>
+
+                <div class="oled">
+
+SMART TRANSFORMER
+
+TEMP : 27.4 C
+
+RUN : 120 s
+
+STATUS : NORMAL
+
+                </div>
+
+            </div>
+
+        </div>
+        <div class="bottom-section">
+
+    <div class="event-box">
+
+        <h2>
+            Event Log
+        </h2>
+
+        <ul id="eventLog">
+
+            <li>
+                System Started
+            </li>
+
+            <li>
+                Temperature Normal
+            </li>
+
+        </ul>
+
+    </div>
+
+    <div class="health-box">
+
+        <h2>
+            System Health
+        </h2>
+
+        <div class="health-status">
+
+            ONLINE
+
+        </div>
+
+    </div>
+
+</div>
+
+    </main>
+
+</div>
+
+<script src="app.js"></script>
+
+<script type="module" src="firebase.js"></script>
+
+</body>
+</html>

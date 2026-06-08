@@ -1,0 +1,128 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:url("https://images.unsplash.com/photo-1506744038136-46273834b3fb")
+    center center/cover no-repeat;
+
+    overflow:hidden;
+}
+
+.overlay{
+    position:absolute;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,0.45);
+}
+
+.login-box{
+
+    position:relative;
+
+    width:420px;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,0.15);
+
+    box-shadow:0 8px 32px rgba(0,0,0,0.4);
+
+}
+
+h1{
+    text-align:center;
+    color:white;
+    margin-bottom:10px;
+}
+
+p{
+    text-align:center;
+    color:#d0d0d0;
+    margin-bottom:30px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+label{
+    color:white;
+    margin-bottom:5px;
+}
+
+input{
+
+    padding:12px;
+
+    margin-bottom:20px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:rgba(255,255,255,0.12);
+
+    color:white;
+
+    outline:none;
+}
+
+input::placeholder{
+    color:#d8d8d8;
+}
+
+button{
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#00aaff;
+
+    color:white;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+button:hover{
+
+    background:#0088cc;
+
+    transform:translateY(-2px);
+}
+
+.footer-text{
+
+    text-align:center;
+
+    margin-top:20px;
+
+    color:#cfcfcf;
+
+    font-size:12px;
+}
